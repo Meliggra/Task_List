@@ -12,7 +12,9 @@ endif()
 # --- Консольная версия ---
 add_executable(ToDo_List main.cpp
     task.h task.cpp
-    tasklist.h tasklist.cpp)
+    tasklist.h tasklist.cpp
+    pomodoro.h
+    pomodoro.cpp)
 
 include(GNUInstallDirs)
 install(TARGETS ToDo_List

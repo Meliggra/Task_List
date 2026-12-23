@@ -1,0 +1,18 @@
+#include "pomodoro.h"
+
+enum class PomodoroPhase {
+    Focus = 0,
+    ShortBreak = 1,
+    LongBreak = 2
+};
+
+constexpr int SecondsPerMinute = 60;
+constexpr int DefaultFocusMinutes = 25;
+constexpr int DefaulShortBreaksMinutes = 5;
+constexpr int DefaultLongBreaksMinutes = 15;
+constexpr int DefaultSessionsBeforeLongBreak = 4;
+
+PomodoroPhase toPhase(int code) {
+    switch (code) 
+}
+
