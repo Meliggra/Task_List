@@ -138,7 +138,7 @@ bool TaskList::completeTask(int id) {
     return true;
 }
 
-std::vector<Task> TaskList::getAll() const {
+std::vector<Task> TaskList::getAll() const { /* вывод всех задач бтв когда-нибудь пригодится*/
     return task_list;
 }
 
