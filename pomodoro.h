@@ -18,6 +18,7 @@ public:
     int getPhaseSeconds() const;
     int getCompletedSessionsCount() const;
     std::string getPhaseName() const;
+    bool isLongBreakEnabled() const;
 
     bool enableLongBreak();
     bool setPhaseDuration(int focus_seconds, int short_break_seconds, int long_break_seconds);

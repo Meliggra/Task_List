@@ -14,7 +14,8 @@ add_executable(ToDo_List main.cpp
     task.h task.cpp
     tasklist.h tasklist.cpp
     pomodoro.h
-    pomodoro.cpp)
+    pomodoro.cpp
+)
 
 include(GNUInstallDirs)
 install(TARGETS ToDo_List

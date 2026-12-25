@@ -52,6 +52,10 @@ std::string PomodoroTimer::getPhaseName() const {
     }
 }
 
+bool PomodoroTimer::isLongBreakEnabled() const {
+    return long_break_enabled;
+}
+
 bool PomodoroTimer::enableLongBreak() {
     if (long_break_enabled || long_break_seconds <= 0) {
         return false;
